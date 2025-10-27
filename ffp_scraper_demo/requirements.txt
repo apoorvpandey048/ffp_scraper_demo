@@ -1,0 +1,7 @@
+requests
+beautifulsoup4
+lxml
+# Optional: add 'httpx' or 'scrapy' later for advanced use
+playwright
+pandas
+openpyxl
